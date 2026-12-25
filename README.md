@@ -4,7 +4,7 @@
 
 ### 🕷️ Your friendly neighborhood developer
 
-I'm a full stack developer from Hyderabad, studying AI & ML at KPRIT (2024 – 2027). I like building real-time systems and on-chain apps, and I lead the KPRIT Blockchain Club's tech side.
+I'm a full stack developer from Hyderabad and a B.Tech AI & ML student at KPRIT (2024 – 2027). I like building real-time systems, AI tools and on-chain apps. I'm also Tech Lead of the Algorand Blockchain Club at KPRIT.
 
 **Open to work** · [LinkedIn](https://linkedin.com/in/cholleti-ram-charan-teja) · [Email](mailto:ramcharancholleti@gmail.com) · [Instagram](https://www.instagram.com/ramcharan_1706)
 
@@ -12,7 +12,16 @@ I'm a full stack developer from Hyderabad, studying AI & ML at KPRIT (2024 – 2
 
 ---
 
-## 🕸️ What I've been building
+## 🔴 Right now
+
+- **Building:** PitCrew, on-chain DeFi automation that runs conditional trades from live price feeds (Node.js, WebSocket, React, TypeScript, Algorand).
+- **Studying:** B.Tech AI & ML at KPRIT, graduating 2027.
+- **Leading:** web development for TEDxKPRIT, and the technical side of the Algorand Blockchain Club at KPRIT.
+- **Status:** open to work.
+
+---
+
+## 🕸️ Earlier work
 
 ### [ChainProof+](https://github.com/Ramcharan1706/Chainproof)
 Digital evidence has to be provably untouched. ChainProof+ hashes files, records custody on Algorand and uses wallet signatures for ownership transfers.
@@ -26,7 +35,7 @@ My SmartBridge Hackathon winner. It explains machine learning concepts with text
 ### [BlockEstate](https://github.com/Ramcharan1706/BlockEstate)
 A property marketplace for buying and selling houses on Algorand, using AlgoKit and PyTeal.
 
-**Also built:** PitCrew (DeFi intent automation), Workplace Safety Monitor (YOLOv8 PPE detection) and the TEDxKPRIT event site (500+ visitors).
+**Also built:** Workplace Safety Monitor (YOLOv8 PPE detection) and the TEDxKPRIT event site (500+ visitors).
 
 ---
 
@@ -38,7 +47,10 @@ Built 5+ REST APIs on PostgreSQL and cut case-tracking time by 40%.
 **Web Development Lead, TEDxKPRIT** · Sep 2025 – Present<br/>
 Designed and shipped the official event site two weeks early.
 
-**Hackathons:** SmartBridge AI/ML winner · Infinova Blockchain 2nd place
+**Hackathons**
+- **Capgemini × Synchrony Tech4Positive Futures (2026):** Team 10 reached the Top 8 from 250 students with an AI-powered, caregiver-guided speech therapy platform.
+- **SmartBridge AI/ML:** Winner
+- **Infinova Blockchain:** 2nd place
 
 ---
 
@@ -51,6 +63,13 @@ Designed and shipped the official event site two weeks early.
 Also: Algorand, YOLOv8, Gunicorn
 
 ---
+
+## 📈 Contributions
+
+<p align="center">
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=Ramcharan1706&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats"/>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ramcharan1706&layout=compact&theme=radical&hide_border=true" alt="Top languages"/>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ramcharan1706/Ramcharan1706/output/github-contribution-grid-snake-dark.svg"/>
