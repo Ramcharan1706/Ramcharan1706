@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ED1D24,50:1A1A2E,100:0F3460&height=180&text=Ram%20Charan%20Teja&fontSize=48&fontColor=ffffff&fontAlignY=40" width="100%" alt="Ram Charan Teja"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ED1D24,50:1A1A2E,100:0F3460&height=180&text=Ram%20Charan%20Teja&fontSize=48&fontColor=ffffff&fontAlignY=40" width="100%" alt="Cholleti Ram Charan Teja"/>
 
 <img src="Ramcharan1706.jpeg" width="170" align="right" alt="Ram Charan Teja"/>
 
