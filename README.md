@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ED1D24,50:1A1A2E,100:0F3460&height=180&text=Ram%20Charan%20Teja&fontSize=48&fontColor=ffffff&fontAlignY=40" width="100%" alt="Cholleti Ram Charan Teja"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ED1D24,50:1A1A2E,100:0F3460&height=180&text=Ram%20Charan%20Teja&fontSize=48&fontColor=ffffff&fontAlignY=40" width="100%" alt="Ram Charan Teja"/>
 
 <img src="Ramcharan1706.jpeg" width="170" align="right" alt="Ram Charan Teja"/>
 
@@ -18,6 +18,14 @@ I'm a full stack developer from Hyderabad and a B.Tech AI & ML student at KPRIT 
 - **Studying:** B.Tech AI & ML at KPRIT, graduating 2027.
 - **Leading:** web development for TEDxKPRIT, and the technical side of the Algorand Blockchain Club at KPRIT.
 - **Status:** open to work.
+
+---
+
+## ⚡ Latest pushes
+
+<!--LATEST:START-->
+_Updates after the first workflow run._
+<!--LATEST:END-->
 
 ---
 
